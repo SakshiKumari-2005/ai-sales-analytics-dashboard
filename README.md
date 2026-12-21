@@ -2,6 +2,15 @@
 
 An interactive business intelligence dashboard built with **Python and Streamlit** that turns raw sales data into actionable insights. It tracks key business metrics, forecasts future sales, segments customers and generates automated business insights.
 
+##Screenshots
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/82c640ba-a294-412c-8ee4-ea43056f0182" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c1c63a99-c7d1-474b-a1b2-3ae9ad52280e" />
+<img width="1449" height="873" alt="image" src="https://github.com/user-attachments/assets/85835eef-90d7-4e9a-8212-ab04a08a2030" />
+<img width="1492" height="923" alt="image" src="https://github.com/user-attachments/assets/e4accdf2-3bfd-459e-9cbd-daa0c341997e" />
+
+
+
+
 ## Features
 
 - **Overview Dashboard:** KPIs for revenue, profit, orders, customers, average order value, profit margin and sales growth
